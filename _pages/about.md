@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Welcome! My name is Nathaniel and I am a machine learning scientist. I am focused on developing methods towards AI interpretability. Currently, I am a Founding Research Scientist at [Guide Labs](guidelabs.ai). We are creating foundational LLMs that are engineered so as to be inherently interpretable.
+Welcome! My name is Nathaniel and I am a machine learning scientist. I am focused on developing methods towards AI interpretability. Currently, I am a Founding Research Scientist at [Guide Labs](https://guidelabs.ai). We are creating foundational LLMs that are engineered so as to be inherently interpretable.
 
 My background is primarily in computational topology and secondarily in algebraic geometry, but I have been dedicated to AI interpretability work since Autumn of 2022. I spent two years making this pivot and honing a new skillset with the support of a Long Term Future Fund grant and a Lightspeed grant. During this time, my goal was to use mechanistic interpretability tools to extract objective functions from complex models.
 
